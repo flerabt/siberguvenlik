@@ -1,3 +1,7 @@
+ns1.website
+ns1.press
+ns0.website
+ns0.space
 ns0.site
 nroq.pw
 nothernkivu.com
