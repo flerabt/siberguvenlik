@@ -1,3 +1,7 @@
+winupdate64.net
+windowsupup.com
+windowssup.in
+windows-kernel.in
 windowskernel.in
 windows24-kernel.in
 windows-10patch.in
