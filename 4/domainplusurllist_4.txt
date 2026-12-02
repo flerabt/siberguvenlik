@@ -1,3 +1,5 @@
+ns3.space
+ns3.site
 ns2.press
 ns1.website
 ns1.press
