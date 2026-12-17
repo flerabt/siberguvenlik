@@ -1,3 +1,6 @@
+npm.jpartifacts.com
+packages.storageartifact.com
+registry.storageartifact.com
 i.vietnam852.com
 n0n.to
 n0n-cases.net
