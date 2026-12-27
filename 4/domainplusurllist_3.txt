@@ -1,3 +1,7 @@
+halktennuyerivar.ml
+halktennuyerilarvar.cf
+halktennuyerivar.tk
+halktenuuyerilarvar.cf
 halktenuyerilervar.tk
 halktenuyerilervar.ml
 halkktenuyerilervar.ml
@@ -96994,6 +96998,7 @@ tr-cep-ziraat-online.tk
 ikramiyeler.com
 e-devletiadeguncellemesi.com
 e-devletbilgiislemleriiaddesi.com
+e-devletbilgiislemleriiaddesi.com
 basvuru-kampany-2020.com
 ziraatdanistaykarari.com
 e-devlet-kart-iade.org
@@ -100993,7 +100998,6 @@ net-edevletkapisiturkiyegovtr.com
 bireysel-aidatiadesi-basvurusu.online
 garantibbvaiade.com
 turkiyegeliridareveduzenleme.com
-xn--formbasvuru-annda-pvc.com
 wvwv-denizbank.com
 wwvv-turkiyegov.com
 eturkiye-girisi.com
@@ -119994,8 +119998,4 @@ kuveytkultur.blogspot.com
 l-kuveytturk.com
 qnbfinbk.com
 qnbfinbnk.com
-isube-garantibankasi.cf
-haziranayihediyeyagmuru.com
-sube-garantibank-iade.cf
-kuveytturkinternetbankaciligi.com
 
